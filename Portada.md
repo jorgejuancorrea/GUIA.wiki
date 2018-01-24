@@ -1,4 +1,3 @@
-# Portada
 Bienvenidos a la Wiki de GUIA.
 
 Por ahora lo único que quiero hacer es probar todas las funcionalidades de esto hasta que implementemos GitHub Enterprise.
