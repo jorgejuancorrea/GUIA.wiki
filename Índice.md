@@ -9,13 +9,13 @@ En esta guía vamos a indicar paso por paso todo lo que se debe hacer para adapt
 3. Atom
 3. Atom Packages
 
-## GitHub Enterprise
+## 1. GitHub Enterprise
 
 
 
-## GitHub Desktop
+## 2. GitHub Desktop
 
-## Atom
+## 3. Atom
 Es el editor de texto Open Source respaldado por la comunidad GitHub.
 
 1. En primer lugar descargamos [Atom](https://atom.io/) y realizamos la instalación.
@@ -65,9 +65,9 @@ Ya tenemos instalado Teletype, ahora podemos hacer dos cosas:
 2. Pinchar en _"Join a portal"_ e introducir el token que nos facilite otro usuario, lo que nos permitiría editar un archivo en su ordenador.
 
 
-#### Install a Package
+#### 4. Install a Package
 En esta sección podremos instalar plugins desarrollados por Atom y por terceros para adaptar el editor a nuestras necesidades (hay un capítulo exclusivo con los packs a instalar)
 
 
-### Atom Packages
+### 4. Atom Packages
 
