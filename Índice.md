@@ -19,11 +19,11 @@ Es el editor de texto Open Source respaldado por la comunidad GitHub.
 
 1. En primer lugar debes descargar [Atom](https://atom.io/) y realizar la instalación.
 
-2. Cuando accedas la primera vez aparecerá un mensaje. Debes indicar "Yes, always", de esta forma abriremos con la aplicación todas las URLs que comiencen con atom:// (como packages, themes, etc...)
+2. Cuando accedas la primera vez aparecerá un mensaje. Debes indicar _"Yes, always"_, de esta forma abriremos con la aplicación todas las URLs que comiencen con atom:// (como packages, themes, etc...)
 
 ![](https://raw.githubusercontent.com/jorgejuancorrea/GUIA/master/img/1.png)
 
-3. Ahora debes centrar tu atención en la pestaña "Welcome Guide". Siguiendo cada enlace te permite familiarizarte con la aplicación.
+3. Ahora debes centrar tu atención en la pestaña _"Welcome Guide"_. Siguiendo cada enlace te permite familiarizarte con la aplicación.
 
 ![](https://raw.githubusercontent.com/jorgejuancorrea/GUIA/master/img/2.png)
 
