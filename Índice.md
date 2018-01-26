@@ -9,6 +9,8 @@ En esta guía vamos a indicar paso por paso todo lo que se debe hacer para adapt
 3. Atom
 3. Atom Packages
 
+
+
 ## 1. GitHub Enterprise
 
 
