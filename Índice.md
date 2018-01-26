@@ -2,12 +2,12 @@
 
 GitHub ofrece un universo de aplicaciones y servicios orientados a mejorar el sistema de producción en entornos colaborativos de desarrollo de software.
 
-En esta guía vamos a indicar paso por paso lo que debes hacer para adaptar el modelo de producción de tu empresa a las siguientes herramientas:
+En esta guía vamos a indicar paso por paso todo lo que se debe hacer para adaptar el modelo de producción a las siguientes herramientas:
 
-	1. GitHub Enterprise
-	2. Github Desktop
-	3. Atom
-	3. Atom Packages
+1. GitHub Enterprise
+2. Github Desktop
+3. Atom
+3. Atom Packages
 
 ## GitHub Enterprise
 
