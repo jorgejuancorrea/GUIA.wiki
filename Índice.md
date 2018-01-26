@@ -27,8 +27,8 @@ Es el editor de texto Open Source respaldado por la comunidad GitHub.
 
 ![](https://raw.githubusercontent.com/jorgejuancorrea/GUIA/master/img/2.png)
 
-    Open a Project: aquí deberás indicar la carpeta en la que vas a alojar todos los proyectos. Esto permite tener todos los ficheros accesibles desde el panel de navegación (lo veremos más adelante)
+  * **Open a Project**: aquí deberás indicar la carpeta en la que vas a alojar todos los proyectos. Esto permite tener todos los ficheros accesibles desde el panel de navegación (lo veremos más adelante)
 
-    Version control with Git and GitHub: este apartado no lo realizaremos porque lo vamos a gestionar con GitHub Desktop, una herramienta mucho más potente para la gestión de los cambios.
+  * **Version control with Git and GitHub**: este apartado no lo realizaremos porque lo vamos a gestionar con GitHub Desktop, una herramienta mucho más potente para la gestión de los cambios.
 
-    Collaborate in real time with Teletype: esta aplicación permite invitar a otro usuario para la edición de un archivo de tu ordenador, algo que puede hacer incluso de forma simultánea y trabajar y hacer una edición compartida en tiempo real.
+  * **Collaborate in real time with Teletype**: esta aplicación permite invitar a otro usuario para la edición de un archivo de tu ordenador, algo que puede hacer incluso de forma simultánea y trabajar y hacer una edición compartida en tiempo real.
