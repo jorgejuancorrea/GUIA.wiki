@@ -1,6 +1,6 @@
 # Implementación de GitHub
 
-GitHub ofrece un universo de aplicaciones y servicios orientados a mejorar el sistema de producción en entornos colaborativos de las empresas tecnológicas.
+GitHub ofrece un universo de aplicaciones y servicios orientados a mejorar el sistema de producción en entornos colaborativos de desarrollo de software.
 
 En esta guía vamos a indicar paso por paso lo que debes hacer para adaptar el modelo de producción de tu empresa a las siguientes herramientas:
 
@@ -18,32 +18,32 @@ En esta guía vamos a indicar paso por paso lo que debes hacer para adaptar el m
 ## Atom
 Es el editor de texto Open Source respaldado por la comunidad GitHub.
 
-1. En primer lugar debes descargar [Atom](https://atom.io/) y realizar la instalación.
+1. En primer lugar descargamos [Atom](https://atom.io/) y realizamos la instalación.
 
-2. Cuando accedas la primera vez aparecerá un mensaje. Debes indicar _"Yes, always"_, de esta forma abriremos con la aplicación todas las URLs que comiencen con atom:// (como packages, themes, etc...)
+2. Cuando accedemos la primera vez aparecerá un mensaje azul de información. Debemos indicar _"Yes, always"_, de esta forma abriremos con la aplicación todas las URLs que comiencen con atom:// (como packages, themes, etc...)
 
 ![](https://raw.githubusercontent.com/jorgejuancorrea/GUIA/master/img/1.png)
 
-3. Ahora debes centrar tu atención en la pestaña _"Welcome Guide"_. Siguiendo cada enlace te permite familiarizarte con la aplicación.
+3. Ahora debemos centrar nuestra atención en la pestaña _"Welcome Guide"_. Siguiendo cada enlace nos permite familiarizarnos con la aplicación.
 
 ![](https://raw.githubusercontent.com/jorgejuancorrea/GUIA/master/img/2.png)
 
 #### Open a Project
-Aquí deberás indicar la carpeta en la que vas a alojar todos los proyectos. Esto permite tener todos los ficheros accesibles desde el panel de navegación (lo veremos más adelante)
+Aquí debemos indicar la carpeta en la que vamos a alojar todos los proyectos. Esto permite tener todos los ficheros accesibles desde el panel de navegación (lo veremos más adelante)
 
 #### Version control with Git and GitHub
-Este apartado no lo realizaremos porque lo vamos a gestionar con GitHub Desktop, una herramienta mucho más potente para la gestión de los cambios.
+Este apartado no lo realizaremos porque lo vamos a gestionar con GitHub Desktop, una herramienta mucho más potente para la gestión de cambios en archivos.
 
 #### Collaborate in real time with Teletype
-Esta aplicación permite invitar a otro usuario para la edición de un archivo de tu ordenador, algo que puede hacer incluso de forma simultánea y trabajar y hacer una edición compartida en tiempo real.
+Este plugin nos permite invitar a otro usuario a editar un arhivo en tiempo real.
 
 Para instalarlo hay que seguir los siguientes pasos:
 
-* Pinchar en el botón azúl _"Install Teletyoe for Atom"_
+* Hacemos clic en el botón azúl _"Install Teletyoe for Atom"_
 
 ![](https://raw.githubusercontent.com/jorgejuancorrea/GUIA/master/img/3.png)
 
-* Después has de hacer hacer clic en el botón _"Install"_ en el panel de instalación que se acaba de abrir (la instalación tarda un poco, no hay que desesperarse)
+* Después hacemos clic en el botón _"Install"_ en el panel de instalación que se acaba de abrir (la instalación tarda un poco, no hay que desesperarse =)
 
 ![](https://raw.githubusercontent.com/jorgejuancorrea/GUIA/master/img/4.png)
 
@@ -51,9 +51,18 @@ Para instalarlo hay que seguir los siguientes pasos:
 
 ![](https://raw.githubusercontent.com/jorgejuancorrea/GUIA/master/img/5.png)
 
-* Hacemos clic en ese icono y aparecerá un pop-up con un enlace que apunta a una página de Atom. Hacemos clic ahí y se carga una página con nuestro token. Le damos a copiar y volvemos al editor.
+* Hacemos clic en ese icono y aparecerá un pop-up con un enlace que apunta a una página de Atom. Al hacer clic en dicho enlace se carga una página con nuestro token. Le damos a _"Copy token"_ y volvemos al editor (si no tenemos hecho el login en GitHub nos pedirá que introduzcamos nuestro usuario y contraseña)
 
 ![](https://raw.githubusercontent.com/jorgejuancorrea/GUIA/master/img/6.png)
+
+* Una vez de vuelta, hacemos clic sobre el icono de la antena y pegamos ese token en el pop-up. Pinchamos en el botón azul _"Sign in"_.
+
+![](https://raw.githubusercontent.com/jorgejuancorrea/GUIA/master/img/7.png)
+
+Ya tenemos instalado Teletype, ahora podemos hacer dos cosas:
+
+1. Pinchar en _"Share"_ y generar un token que facilitaremos a otro usuario para editar un arhivo. 
+2. Pinchar en _"Join a portal"_ e introducir el token que nos facilite otro usuario, lo que nos permitiría editar un archivo en su ordenador.
 
 
 #### Install a Package
